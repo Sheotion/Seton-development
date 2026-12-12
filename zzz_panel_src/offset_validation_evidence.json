@@ -1,0 +1,1076 @@
+[
+ {
+  "name": "App_GetTargetFrameRate",
+  "rva": "0x2086a7a0",
+  "kind": "OK-code",
+  "sig": "jmp qword ptr [rip - 0x1b324217]; nop word ptr [rax + rax]"
+ },
+ {
+  "name": "App_SetTargetFrameRate",
+  "rva": "0x2086a7b0",
+  "kind": "OK-code",
+  "sig": "jmp qword ptr [rip - 0x1b32421f]; nop word ptr [rax + rax]"
+ },
+ {
+  "name": "Quality_SetVSyncCount",
+  "rva": "0x204c66a0",
+  "kind": "OK-code",
+  "sig": "jmp qword ptr [rip - 0x1af813c7]; nop word ptr [rax + rax]"
+ },
+ {
+  "name": "Camera_GetFOV",
+  "rva": "0x203e7d20",
+  "kind": "OK-code",
+  "sig": "jmp qword ptr [rip - 0x1aea67cf]; nop word ptr [rax + rax]"
+ },
+ {
+  "name": "Camera_SetFOV",
+  "rva": "0x203e7d30",
+  "kind": "OK-code",
+  "sig": "mov rax, qword ptr [rip - 0x1aea67d7]; jmp rax; nop word ptr [rax + rax]"
+ },
+ {
+  "name": "Cinemachine_PushState",
+  "rva": "0x20eaf070",
+  "kind": "OK-prologue",
+  "sig": "push r14; push rsi; push rdi; push rbx"
+ },
+ {
+  "name": "Camera_GetMain",
+  "rva": "0x203e92b0",
+  "kind": "OK-code",
+  "sig": "jmp qword ptr [rip - 0x1aea7adf]; nop word ptr [rax + rax]"
+ },
+ {
+  "name": "Component_GetTransform",
+  "rva": "0x1ff5e100",
+  "kind": "OK-code",
+  "sig": "jmp qword ptr [rip - 0x1aa1d137]; nop word ptr [rax + rax]"
+ },
+ {
+  "name": "Transform_GetPosition",
+  "rva": "0x202e7a30",
+  "kind": "OK-prologue",
+  "sig": "push rsi; sub rsp, 0x30; mov rax, rdx; mov rsi, rcx"
+ },
+ {
+  "name": "Transform_SetPosition",
+  "rva": "0x202e7a90",
+  "kind": "OK-code",
+  "sig": "mov rax, qword ptr [rip - 0x1ada168f]; jmp rax; nop word ptr [rax + rax]"
+ },
+ {
+  "name": "Transform_GetForward",
+  "rva": "0x202e8270",
+  "kind": "OK-prologue",
+  "sig": "push rsi; sub rsp, 0x70; movaps xmmword ptr [rsp + 0x60], xmm9"
+ },
+ {
+  "name": "Transform_GetRight",
+  "rva": "0x202e7ef0",
+  "kind": "OK-prologue",
+  "sig": "push rsi; sub rsp, 0x70; movaps xmmword ptr [rsp + 0x60], xmm9"
+ },
+ {
+  "name": "Chat_SkipStoryPlay",
+  "rva": "0x1b121540",
+  "kind": "OK-prologue",
+  "sig": "push rsi; push rdi; sub rsp, 0x28; mov rsi, rcx"
+ },
+ {
+  "name": "ChatPlus_SkipStoryPlay",
+  "rva": "0x193db420",
+  "kind": "OK-prologue",
+  "sig": "push rsi; push rdi; sub rsp, 0x28; mov rsi, rcx"
+ },
+ {
+  "name": "ChatPlus_Update",
+  "rva": "0x193da020",
+  "kind": "OK-prologue",
+  "sig": "push rsi; push rdi; sub rsp, 0x38; movaps xmmword ptr [rsp + 0x20], xmm6"
+ },
+ {
+  "name": "MainCity_SkipStoryPlay",
+  "rva": "0x18643aa0",
+  "kind": "OK-prologue",
+  "sig": "push rsi; push rdi; sub rsp, 0x28; mov rsi, rcx"
+ },
+ {
+  "name": "MainCity_Update",
+  "rva": "0x186459f0",
+  "kind": "OK-prologue",
+  "sig": "push rsi; push rdi; sub rsp, 0x38; movaps xmmword ptr [rsp + 0x20], xmm6"
+ },
+ {
+  "name": "Buddy_GetSkillLevelByType",
+  "rva": "0x13196c60",
+  "kind": "OK-prologue",
+  "sig": "push rsi; push rdi; sub rsp, 0x28; mov esi, edx"
+ },
+ {
+  "name": "Avatar_SkinUnlock",
+  "rva": "0x13195420",
+  "kind": "OK-prologue",
+  "sig": "push rsi; push rdi; push rbx; sub rsp, 0x20"
+ },
+ {
+  "name": "Avatar_InitDataItem",
+  "rva": "0x131953d0",
+  "kind": "OK-prologue",
+  "sig": "push rsi; push rdi; sub rsp, 0x28; mov esi, edx"
+ },
+ {
+  "name": "OnBeingHit",
+  "rva": "0x1572e8d0",
+  "kind": "OK-prologue",
+  "sig": "push rbp; push r15; push r14; push r13"
+ },
+ {
+  "name": "TakeDamage",
+  "rva": "0x1572c580",
+  "kind": "OK-prologue",
+  "sig": "push rsi; push rdi; sub rsp, 0x28; mov rsi, rdx"
+ },
+ {
+  "name": "MultiHit",
+  "rva": "0x1572c580",
+  "kind": "OK-prologue",
+  "sig": "push rsi; push rdi; sub rsp, 0x28; mov rsi, rdx"
+ },
+ {
+  "name": "SprintCooldown",
+  "rva": "0x15732730",
+  "kind": "OK-prologue",
+  "sig": "push r14; push rsi; push rdi; push rbp"
+ },
+ {
+  "name": "DamageMultiplier",
+  "rva": "0x15732730",
+  "kind": "OK-prologue",
+  "sig": "push r14; push rsi; push rdi; push rbp"
+ },
+ {
+  "name": "PropMod_KBF",
+  "rva": "0x14ab8780",
+  "kind": "OK-prologue",
+  "sig": "push r15; push r14; push r13; push r12"
+ },
+ {
+  "name": "SpecialEnergy",
+  "rva": "0x15732730",
+  "kind": "OK-prologue",
+  "sig": "push r14; push rsi; push rdi; push rbp"
+ },
+ {
+  "name": "UltimateDecibel",
+  "rva": "0x15732730",
+  "kind": "OK-prologue",
+  "sig": "push r14; push rsi; push rdi; push rbp"
+ },
+ {
+  "name": "AlwaysStun",
+  "rva": "0x15732730",
+  "kind": "OK-prologue",
+  "sig": "push r14; push rsi; push rdi; push rbp"
+ },
+ {
+  "name": "InfiniteAssist",
+  "rva": "0x15732730",
+  "kind": "OK-prologue",
+  "sig": "push r14; push rsi; push rdi; push rbp"
+ },
+ {
+  "name": "AirCombat_ParryHit",
+  "rva": "0x15edf950",
+  "kind": "OK-prologue",
+  "sig": "push rsi; push rdi; sub rsp, 0x48; mov rsi, rcx"
+ },
+ {
+  "name": "AirCombat_ParryBtn",
+  "rva": "0x15edece0",
+  "kind": "OK-prologue",
+  "sig": "push r14; push rsi; push rdi; push rbx"
+ },
+ {
+  "name": "ElementChanger",
+  "rva": "0x1a77a120",
+  "kind": "OK-prologue",
+  "sig": "push r15; push r14; push r13; push r12"
+ },
+ {
+  "name": "AJHN_ApplyHit",
+  "rva": "0x151861f0",
+  "kind": "OK-prologue",
+  "sig": "push r15; push r14; push r12; push rsi"
+ },
+ {
+  "name": "AJHN_ApplyHitAdv",
+  "rva": "0x15189a60",
+  "kind": "OK-prologue",
+  "sig": "push rbp; push r15; push r14; push r13"
+ },
+ {
+  "name": "LD_DecreaseHp",
+  "rva": "0x16e51f00",
+  "kind": "OK-prologue",
+  "sig": "push r14; push rsi; push rdi; push rbp"
+ },
+ {
+  "name": "LD_DecreaseSp",
+  "rva": "0x16e521e0",
+  "kind": "OK-prologue",
+  "sig": "push rsi; push rdi; push rbp; push rbx"
+ },
+ {
+  "name": "KBF_ModifyProp4",
+  "rva": "0x14ab4830",
+  "kind": "OK-prologue",
+  "sig": "push r14; push rsi; push rdi; push rbp"
+ },
+ {
+  "name": "KBF_GetProp",
+  "rva": "0x14abc7a0",
+  "kind": "OK-prologue",
+  "sig": "push rsi; push rdi; push rbx; sub rsp, 0x20"
+ },
+ {
+  "name": "Entity_GetCamp",
+  "rva": "0x12c5f380",
+  "kind": "OK-prologue",
+  "sig": "push rsi; push rdi; push rbx; sub rsp, 0x20"
+ },
+ {
+  "name": "Entity_GetProps",
+  "rva": "0x1dcacbb0",
+  "kind": "OK-prologue",
+  "sig": "push rsi; push rdi; push rbx; sub rsp, 0x20"
+ },
+ {
+  "name": "Element_VariantMap",
+  "rva": "0x1921abf0",
+  "kind": "OK-prologue",
+  "sig": "push r14; push rsi; push rdi; push rbx"
+ },
+ {
+  "name": "GetLocalAvatar",
+  "rva": "0x11845010",
+  "kind": "OK-prologue",
+  "sig": "push rsi; push rdi; sub rsp, 0x28; mov rsi, rcx"
+ },
+ {
+  "name": "Fly_TeleportToPos",
+  "rva": "0x11829db0",
+  "kind": "OK-prologue",
+  "sig": "push r14; push rsi; push rdi; push rbx"
+ },
+ {
+  "name": "Fly_SetCollision",
+  "rva": "0x205aebe0",
+  "kind": "OK-prologue",
+  "sig": "push rbp; push rsi; push rdi; push rbx"
+ },
+ {
+  "name": "Avatar_Level",
+  "rva": "0x13194f40",
+  "kind": "OK-prologue",
+  "sig": "push r15; push r14; push rsi; push rdi"
+ },
+ {
+  "name": "Avatar_Talent",
+  "rva": "0x13194f40",
+  "kind": "OK-prologue",
+  "sig": "push r15; push r14; push rsi; push rdi"
+ },
+ {
+  "name": "Avatar_SkillLevel",
+  "rva": "0x13196c60",
+  "kind": "OK-prologue",
+  "sig": "push rsi; push rdi; sub rsp, 0x28; mov esi, edx"
+ },
+ {
+  "name": "DumbEnemies",
+  "rva": "0x1fdf4470",
+  "kind": "OK-prologue",
+  "sig": "push rsi; sub rsp, 0x20; mov rsi, rcx; cmp byte ptr [rip - 0x1a92fd48], 0"
+ },
+ {
+  "name": "DumbEnemies_Fixed",
+  "rva": "0x1fdf47e0",
+  "kind": "OK-prologue",
+  "sig": "push rsi; push rdi; sub rsp, 0x28; mov rsi, rcx"
+ },
+ {
+  "name": "AI_SetActive",
+  "rva": "0x1182a300",
+  "kind": "OK-prologue",
+  "sig": "push rbp; push r14; push rsi; push rdi"
+ },
+ {
+  "name": "BattleRegion_Update",
+  "rva": "0x159fc1f0",
+  "kind": "OK-prologue",
+  "sig": "push rbp; push rsi; sub rsp, 0x48; lea rbp, [rsp + 0x40]"
+ },
+ {
+  "name": "FreezeEnemies",
+  "rva": "0x157366d0",
+  "kind": "OK-code",
+  "sig": "mov rax, qword ptr [rdx]; mov edx, dword ptr [rdx + 8]; mov dword ptr [rcx + 0xe"
+ },
+ {
+  "name": "AutoDialogue",
+  "rva": "0x193da020",
+  "kind": "OK-prologue",
+  "sig": "push rsi; push rdi; sub rsp, 0x38; movaps xmmword ptr [rsp + 0x20], xmm6"
+ },
+ {
+  "name": "Chat_GetCanAutoNext",
+  "rva": "0x1b1216b0",
+  "kind": "OK-prologue",
+  "sig": "push rsi; push rdi; sub rsp, 0x28; mov rsi, rcx"
+ },
+ {
+  "name": "Chat_UpdateSkip",
+  "rva": "0x1b121660",
+  "kind": "OK-prologue",
+  "sig": "push rsi; push rdi; sub rsp, 0x28; cmp byte ptr [rip - 0x15c0978b], 0"
+ },
+ {
+  "name": "Chat_StartSkip",
+  "rva": "0x1b1213f0",
+  "kind": "OK-prologue",
+  "sig": "push rsi; sub rsp, 0x20; mov rsi, rcx; cmp byte ptr [rip - 0x15c09521], 0"
+ },
+ {
+  "name": "Chat_OnNodeRun",
+  "rva": "0x1b1213a0",
+  "kind": "OK-prologue",
+  "sig": "push rsi; push rdi; sub rsp, 0x28; cmp byte ptr [rip - 0x15c094d0], 0"
+ },
+ {
+  "name": "TypeText_Skip",
+  "rva": "0x1b145c30",
+  "kind": "OK-prologue",
+  "sig": "push rsi; push rdi; sub rsp, 0x28; mov rsi, rcx"
+ },
+ {
+  "name": "Galgame_SkipUI",
+  "rva": "0x1d39a420",
+  "kind": "OK-prologue",
+  "sig": "push rsi; sub rsp, 0x20; mov rsi, rcx; cmp byte ptr [rip - 0x179b736c], 0"
+ },
+ {
+  "name": "MainCity_StartSkip",
+  "rva": "0x18643470",
+  "kind": "OK-prologue",
+  "sig": "push rsi; push rdi; push rbx; sub rsp, 0x30"
+ },
+ {
+  "name": "MainCity_ShowTrans",
+  "rva": "0x18647540",
+  "kind": "OK-prologue",
+  "sig": "push r15; push r14; push r13; push r12"
+ },
+ {
+  "name": "MainCity_GetOptBtn",
+  "rva": "0x186473c0",
+  "kind": "OK-prologue",
+  "sig": "push rsi; push rdi; push rbp; push rbx"
+ },
+ {
+  "name": "UIBtn_GetBase",
+  "rva": "0x12eff520",
+  "kind": "OK-prologue",
+  "sig": "push rsi; sub rsp, 0x30; mov rsi, rcx; cmp byte ptr [rip - 0xd51ab7c], 0"
+ },
+ {
+  "name": "UIBtn_Click",
+  "rva": "0x1c7e11c0",
+  "kind": "OK-prologue",
+  "sig": "push rsi; push rdi; push rbx; sub rsp, 0x20"
+ },
+ {
+  "name": "ChatPlus_StartSkip",
+  "rva": "0x193db620",
+  "kind": "OK-prologue",
+  "sig": "push rsi; push rdi; push rbx; sub rsp, 0x30"
+ },
+ {
+  "name": "CriVideo_Play",
+  "rva": "0x1950fa00",
+  "kind": "OK-prologue",
+  "sig": "push rsi; sub rsp, 0x20; mov rsi, rcx; cmp byte ptr [rip - 0x14010a85], 0"
+ },
+ {
+  "name": "CriVideo_Stop",
+  "rva": "0x19510b00",
+  "kind": "OK-prologue",
+  "sig": "push rsi; push rdi; sub rsp, 0x28; mov rsi, rcx"
+ },
+ {
+  "name": "CriVideo_Finish",
+  "rva": "0x1950f860",
+  "kind": "OK-prologue",
+  "sig": "push rsi; sub rsp, 0x20; mov rsi, rcx; cmp byte ptr [rip - 0x140108e7], 0"
+ },
+ {
+  "name": "MobVacuum",
+  "rva": "0x157366d0",
+  "kind": "OK-code",
+  "sig": "mov rax, qword ptr [rdx]; mov edx, dword ptr [rdx + 8]; mov dword ptr [rcx + 0xe"
+ },
+ {
+  "name": "KillAura",
+  "rva": "0x159fc1f0",
+  "kind": "OK-prologue",
+  "sig": "push rbp; push rsi; sub rsp, 0x48; lea rbp, [rsp + 0x40]"
+ },
+ {
+  "name": "InstantWin",
+  "rva": "0x151c7d40",
+  "kind": "OK-prologue",
+  "sig": "push rbp; push r15; push r14; push rsi"
+ },
+ {
+  "name": "Win_BossBeginEnd",
+  "rva": "0x13316990",
+  "kind": "OK-prologue",
+  "sig": "push r15; push r14; push r12; push rsi"
+ },
+ {
+  "name": "Win_BossPrep",
+  "rva": "0x133172f0",
+  "kind": "OK-prologue",
+  "sig": "push r15; push r14; push r12; push rsi"
+ },
+ {
+  "name": "Win_HadalPrep",
+  "rva": "0x15118a70",
+  "kind": "OK-prologue",
+  "sig": "push r15; push r14; push r13; push r12"
+ },
+ {
+  "name": "Win_HadalBeginEnd",
+  "rva": "0x15118eb0",
+  "kind": "OK-prologue",
+  "sig": "push rsi; push rdi; push rbx; sub rsp, 0x40"
+ },
+ {
+  "name": "Win_LDLevelEnd",
+  "rva": "0x1c2d5850",
+  "kind": "OK-prologue",
+  "sig": "push r15; push r14; push rsi; push rdi"
+ },
+ {
+  "name": "RoleSelect_CollectUnowned",
+  "rva": "0x1a1ae6c0",
+  "kind": "OK-prologue",
+  "sig": "push rsi; sub rsp, 0x20; mov rsi, rcx; cmp byte ptr [rip - 0x14c86edd], 0"
+ },
+ {
+  "name": "RoleSelect_CanClick",
+  "rva": "0x1a2a4620",
+  "kind": "OK-prologue",
+  "sig": "push rsi; sub rsp, 0x20; mov rsi, rcx; cmp byte ptr [rip - 0x14d788a4], 0"
+ },
+ {
+  "name": "Combat_ResolveHit",
+  "rva": "0xc98f990",
+  "kind": "OK-prologue",
+  "sig": "push rbp; push r15; push r14; push r13"
+ },
+ {
+  "name": "Combat_HitDirect",
+  "rva": "0xc972cb0",
+  "kind": "OK-prologue",
+  "sig": "push rbp; push r15; push r14; push r13"
+ },
+ {
+  "name": "Combat_HitDirect2",
+  "rva": "0x11696cd0",
+  "kind": "OK-prologue",
+  "sig": "push rbp; push r15; push r14; push r13"
+ },
+ {
+  "name": "Combat_TryHit",
+  "rva": "0xc968750",
+  "kind": "OK-prologue",
+  "sig": "push r15; push r14; push r13; push r12"
+ },
+ {
+  "name": "Combat_EntityTick",
+  "rva": "0x1413f3b0",
+  "kind": "OK-prologue",
+  "sig": "push r15; push r14; push rsi; push rdi"
+ },
+ {
+  "name": "Fighter_GetCamp",
+  "rva": "0x15732450",
+  "kind": "OK-code",
+  "sig": "mov eax, dword ptr [rcx + 0xb0]; ret; nop word ptr [rax + rax]"
+ },
+ {
+  "name": "KBF_PropModMain",
+  "rva": "0x14abbd30",
+  "kind": "OK-prologue",
+  "sig": "push r15; push r14; push r13; push r12"
+ },
+ {
+  "name": "KBF_PropModInner",
+  "rva": "0x14ab4a80",
+  "kind": "OK-prologue",
+  "sig": "push r15; push r14; push rsi; push rdi"
+ },
+ {
+  "name": "HitInfo_GetElem",
+  "rva": "0x145ca4f0",
+  "kind": "OK-prologue",
+  "sig": "push rsi; push rdi; push rbx; sub rsp, 0x20"
+ },
+ {
+  "name": "HitInfo_GetSpecText",
+  "rva": "0x145f0130",
+  "kind": "OK-prologue",
+  "sig": "push rsi; sub rsp, 0x20; mov rsi, rcx; cmp byte ptr [rip - 0xf103137], 0"
+ },
+ {
+  "name": "Physics_MoveInst",
+  "rva": "0x13ae7700",
+  "kind": "OK-prologue",
+  "sig": "push r14; push rsi; push rdi; push rbx"
+ },
+ {
+  "name": "Physics_MoveStat",
+  "rva": "0x15ff83e0",
+  "kind": "OK-prologue",
+  "sig": "push rsi; push rdi; push rbx; sub rsp, 0xf0"
+ },
+ {
+  "name": "Entity_GetTimeScale",
+  "rva": "0x1e198510",
+  "kind": "OK-prologue",
+  "sig": "push rsi; push rdi; sub rsp, 0x38; movaps xmmword ptr [rsp + 0x20], xmm6"
+ },
+ {
+  "name": "Entity_GetID",
+  "rva": "0x1e41e370",
+  "kind": "OK-code",
+  "sig": "mov eax, dword ptr [rcx + 0x30]; ret; nop word ptr cs:[rax + rax]"
+ },
+ {
+  "name": "Hack_SetInvincible",
+  "rva": "0x1510ce10",
+  "kind": "OK-prologue",
+  "sig": "push rsi; push rdi; push rbx; sub rsp, 0x20"
+ },
+ {
+  "name": "Hack_ClearAlert",
+  "rva": "0x1510ec10",
+  "kind": "OK-prologue",
+  "sig": "push rbp; push rsi; push rdi; sub rsp, 0x50"
+ },
+ {
+  "name": "Skin_AllowEquip",
+  "rva": "0x18d9af90",
+  "kind": "OK-prologue",
+  "sig": "push rsi; push rdi; sub rsp, 0x68; mov rdi, rdx"
+ },
+ {
+  "name": "MonsterDB_EntryGetId",
+  "rva": "0x1d812d30",
+  "kind": "OK-prologue",
+  "sig": "push rsi; push rdi; sub rsp, 0x38; mov rsi, rcx"
+ },
+ {
+  "name": "MonsterDB_EntryGetName",
+  "rva": "0x1d8135d0",
+  "kind": "OK-prologue",
+  "sig": "push rsi; push rdi; sub rsp, 0x38; mov rsi, rcx"
+ },
+ {
+  "name": "Win_RequestDungeonEnd",
+  "rva": "0x151c86a0",
+  "kind": "OK-prologue",
+  "sig": "push r15; push r14; push rsi; push rdi"
+ },
+ {
+  "name": "MainCity_FinishChat",
+  "rva": "0x1a30fb70",
+  "kind": "OK-prologue",
+  "sig": "push rsi; sub rsp, 0x20; mov rsi, rcx; cmp byte ptr [rip - 0x14e18858], 0"
+ },
+ {
+  "name": "InLevel_FinishChat",
+  "rva": "0x1b2ddde0",
+  "kind": "OK-prologue",
+  "sig": "push rsi; push rdi; push rbx; sub rsp, 0x30"
+ },
+ {
+  "name": "Animator_SetSpeed",
+  "rva": "0x212ee240",
+  "kind": "OK-code",
+  "sig": "mov rax, qword ptr [rip - 0x1bda70ef]; jmp rax; nop word ptr [rax + rax]"
+ },
+ {
+  "name": "Agent_IsUnlocked",
+  "rva": "0x149fe530",
+  "kind": "OK-prologue",
+  "sig": "push rsi; push rdi; push rbp; push rbx"
+ },
+ {
+  "name": "Agent_IsTrial",
+  "rva": "0x149fc8b0",
+  "kind": "OK-prologue",
+  "sig": "push r14; push rsi; push rdi; push rbx"
+ },
+ {
+  "name": "Agent_CanUse",
+  "rva": "0x149fcd40",
+  "kind": "OK-prologue",
+  "sig": "push rsi; push rdi; push rbx; sub rsp, 0x30"
+ },
+ {
+  "name": "Agent_Check1",
+  "rva": "0x149fc0e0",
+  "kind": "OK-prologue",
+  "sig": "push rsi; push rdi; push rbx; sub rsp, 0x30"
+ },
+ {
+  "name": "Agent_Check2",
+  "rva": "0x149fc810",
+  "kind": "OK-prologue",
+  "sig": "push rsi; push rdi; sub rsp, 0x28; mov rsi, rdx"
+ },
+ {
+  "name": "Agent_Check3",
+  "rva": "0x149fda40",
+  "kind": "OK-prologue",
+  "sig": "push rsi; push rdi; push rbx; sub rsp, 0x20"
+ },
+ {
+  "name": "Agent_GetLevel",
+  "rva": "0x17a252d0",
+  "kind": "OK-prologue",
+  "sig": "sub rsp, 0x28; mov rax, qword ptr [rcx + 0x70]; test rax, rax; je 0x197a252e5"
+ },
+ {
+  "name": "Agent_GetStar",
+  "rva": "0x17a25310",
+  "kind": "OK-code",
+  "sig": "mov eax, 1; ret; nop word ptr cs:[rax + rax]"
+ },
+ {
+  "name": "Agent_GetSkillLv",
+  "rva": "0x17a27fb0",
+  "kind": "OK-prologue",
+  "sig": "push rsi; push rdi; push rbx; sub rsp, 0x20"
+ },
+ {
+  "name": "Skin_IsSingle",
+  "rva": "0x114e8690",
+  "kind": "OK-code",
+  "sig": "cmp dword ptr [rcx + 0x28], 1; sete al; ret; nop dword ptr [rax + rax]"
+ },
+ {
+  "name": "Skin_IsMulti",
+  "rva": "0x114e8530",
+  "kind": "OK-code",
+  "sig": "cmp dword ptr [rcx + 0x28], 2; sete al; ret; nop dword ptr [rax + rax]"
+ },
+ {
+  "name": "Skin_IsSkinGet",
+  "rva": "0x1be11750",
+  "kind": "OK-prologue",
+  "sig": "push rsi; push rdi; sub rsp, 0x28; mov esi, ecx"
+ },
+ {
+  "name": "Skin_IsOwned",
+  "rva": "0x1ded5d60",
+  "kind": "OK-prologue",
+  "sig": "push rsi; push rdi; push rbx; sub rsp, 0x20"
+ },
+ {
+  "name": "Skin_IsOwnedObj",
+  "rva": "0x1ded5e80",
+  "kind": "OK-prologue",
+  "sig": "push rsi; push rdi; sub rsp, 0x28; mov rsi, rdx"
+ },
+ {
+  "name": "Skin_IsOwnedObj2",
+  "rva": "0x1ded3010",
+  "kind": "OK-prologue",
+  "sig": "push rbp; push r15; push r14; push rsi"
+ },
+ {
+  "name": "Skin_SwitchTo",
+  "rva": "0x1b798310",
+  "kind": "OK-prologue",
+  "sig": "push r14; push rsi; push rdi; push rbx"
+ },
+ {
+  "name": "Skin_OnClickSwitch",
+  "rva": "0x1b79b040",
+  "kind": "OK-prologue",
+  "sig": "push r14; push rsi; push rdi; push rbp"
+ },
+ {
+  "name": "Skin_MgrIsOwned",
+  "rva": "0x1b8bfa60",
+  "kind": "OK-prologue",
+  "sig": "push r14; push rsi; push rdi; push rbx"
+ },
+ {
+  "name": "Skin_MgrFilter",
+  "rva": "0x1b8be150",
+  "kind": "OK-prologue",
+  "sig": "push rbp; push r15; push r14; push r13"
+ },
+ {
+  "name": "Skin_DataGetState",
+  "rva": "0x157603d0",
+  "kind": "OK-prologue",
+  "sig": "push r15; push r14; push rsi; push rdi"
+ },
+ {
+  "name": "RoleSelect_InitList",
+  "rva": "0x149fbe40",
+  "kind": "OK-prologue",
+  "sig": "push r15; push r14; push rsi; push rdi"
+ },
+ {
+  "name": "RoleSelect_MissionLock",
+  "rva": "0x1631b0f0",
+  "kind": "OK-prologue",
+  "sig": "push r14; push rsi; push rdi; push rbx"
+ },
+ {
+  "name": "UID_TipsUpdate",
+  "rva": "0x1c028820",
+  "kind": "OK-prologue",
+  "sig": "push rsi; sub rsp, 0x20; mov rsi, rcx; cmp byte ptr [rip - 0x1664c247], 0"
+ },
+ {
+  "name": "UID_TipsRefresh",
+  "rva": "0x1c029120",
+  "kind": "OK-prologue",
+  "sig": "push rsi; push rdi; push rbx; sub rsp, 0x30"
+ },
+ {
+  "name": "Endurance_IsOut",
+  "rva": "0x19cfac90",
+  "kind": "OK-prologue",
+  "sig": "push rsi; sub rsp, 0x20; mov rsi, rcx; cmp byte ptr [rip - 0x143087df], 0"
+ },
+ {
+  "name": "Endurance_GetCur",
+  "rva": "0x19cfa690",
+  "kind": "OK-prologue",
+  "sig": "push rsi; push rdi; sub rsp, 0x28; mov rsi, rcx"
+ },
+ {
+  "name": "Endurance_GetMax",
+  "rva": "0x19cfaac0",
+  "kind": "OK-prologue",
+  "sig": "push rsi; push rdi; sub rsp, 0x28; mov rsi, rcx"
+ },
+ {
+  "name": "Endurance_Sprint",
+  "rva": "0x19cf98a0",
+  "kind": "OK-prologue",
+  "sig": "push r15; push r14; push r12; push rsi"
+ },
+ {
+  "name": "Elem_FFP_Get",
+  "rva": "0x17ea3dd0",
+  "kind": "OK-prologue",
+  "sig": "push rsi; push rdi; sub rsp, 0x38; mov rsi, rcx"
+ },
+ {
+  "name": "Elem_Var1_Get",
+  "rva": "0x135f71f0",
+  "kind": "OK-code",
+  "sig": "mov eax, dword ptr [rcx + 0x2c]; ret; nop word ptr cs:[rax + rax]"
+ },
+ {
+  "name": "Elem_Var2_Get",
+  "rva": "0x12e688f0",
+  "kind": "OK-prologue",
+  "sig": "push rsi; sub rsp, 0x20; mov rsi, rcx; cmp byte ptr [rip - 0xd9491c5], 0"
+ },
+ {
+  "name": "Elem_ApplyAttr",
+  "rva": "0x174135d0",
+  "kind": "OK-prologue",
+  "sig": "push r15; push r14; push rsi; push rdi"
+ },
+ {
+  "name": "Win_BattleEnd",
+  "rva": "0x13ff4cc0",
+  "kind": "OK-prologue",
+  "sig": "push r15; push r14; push r13; push r12"
+ },
+ {
+  "name": "Win_BattleIsEnd",
+  "rva": "0x13fee440",
+  "kind": "OK-code",
+  "sig": "mov al, 1; ret; nop word ptr cs:[rax + rax]"
+ },
+ {
+  "name": "Win_LevelEndStatic",
+  "rva": "0x15f1a420",
+  "kind": "OK-prologue",
+  "sig": "push r15; push r14; push r12; push rsi"
+ },
+ {
+  "name": "UID_GetShown",
+  "rva": "0x1c029840",
+  "kind": "OK-prologue",
+  "sig": "push rsi; sub rsp, 0x20; mov rsi, rcx; cmp byte ptr [rip - 0x1664d263], 0"
+ },
+ {
+  "name": "UID_UpdateInfo",
+  "rva": "0x1c028270",
+  "kind": "OK-prologue",
+  "sig": "push r14; push rsi; push rdi; push rbx"
+ },
+ {
+  "name": "MonsterDB_GetAll",
+  "rva": "0x18f8c3e0",
+  "kind": "OK-prologue",
+  "sig": "push rsi; push rdi; push rbx; sub rsp, 0x20"
+ },
+ {
+  "name": "MonsterDB_GetById",
+  "rva": "0x18f8c180",
+  "kind": "OK-prologue",
+  "sig": "push r15; push r14; push rsi; push rdi"
+ },
+ {
+  "name": "Monster_Create",
+  "rva": "0x1b920670",
+  "kind": "OK-prologue",
+  "sig": "push r15; push r14; push r13; push r12"
+ },
+ {
+  "name": "Monster_CreateSync",
+  "rva": "0x13161aa0",
+  "kind": "OK-prologue",
+  "sig": "push r15; push r14; push r13; push r12"
+ },
+ {
+  "name": "Monster_WaveCreate",
+  "rva": "0x13d09190",
+  "kind": "OK-prologue",
+  "sig": "push r15; push r14; push r13; push r12"
+ },
+ {
+  "name": "Ability_Trigger",
+  "rva": "0x1c2dff70",
+  "kind": "OK-prologue",
+  "sig": "push rbp; push r15; push r14; push rsi"
+ },
+ {
+  "name": "Hack_SwitchTo",
+  "rva": "0x15109c40",
+  "kind": "OK-prologue",
+  "sig": "push r15; push r14; push r12; push rsi"
+ },
+ {
+  "name": "Hack_OnUpdate",
+  "rva": "0x15108e00",
+  "kind": "OK-prologue",
+  "sig": "push rbp; push rsi; push rdi; sub rsp, 0x70"
+ },
+ {
+  "name": "Object_FindAll",
+  "rva": "0x202e3e30",
+  "kind": "OK-code",
+  "sig": "jmp qword ptr [rip - 0x1ada016f]; nop word ptr [rax + rax]"
+ },
+ {
+  "name": "Object_FindObjects",
+  "rva": "0x202e3d10",
+  "kind": "OK-code",
+  "sig": "jmp qword ptr [rip - 0x1ad9dbff]; nop word ptr [rax + rax]"
+ },
+ {
+  "name": "Object_GetName",
+  "rva": "0x202e2480",
+  "kind": "OK-prologue",
+  "sig": "push rsi; sub rsp, 0x20; mov rsi, rcx; cmp byte ptr [rip - 0x1a927615], 0"
+ },
+ {
+  "name": "Object_SetName",
+  "rva": "0x202dcd40",
+  "kind": "OK-prologue",
+  "sig": "push rsi; push rdi; sub rsp, 0x28; mov rsi, rdx"
+ },
+ {
+  "name": "Object_Instantiate",
+  "rva": "0x202e2ce0",
+  "kind": "OK-prologue",
+  "sig": "push rsi; push rdi; sub rsp, 0x28; mov rsi, rcx"
+ },
+ {
+  "name": "Object_Destroy",
+  "rva": "0x202e3c40",
+  "kind": "OK-prologue",
+  "sig": "push rsi; sub rsp, 0x20; mov rsi, rcx; cmp byte ptr [rip - 0x1a928dc9], 0"
+ },
+ {
+  "name": "GO_GetTransform",
+  "rva": "0x203f55c0",
+  "kind": "OK-code",
+  "sig": "jmp qword ptr [rip - 0x1aeb0b87]; nop word ptr [rax + rax]"
+ },
+ {
+  "name": "GO_SetActive",
+  "rva": "0x203f5610",
+  "kind": "OK-code",
+  "sig": "mov rax, qword ptr [rip - 0x1aeb0baf]; jmp rax; nop word ptr [rax + rax]"
+ },
+ {
+  "name": "GO_GetActiveSelf",
+  "rva": "0x203f5620",
+  "kind": "OK-code",
+  "sig": "jmp qword ptr [rip - 0x1aeb0bb7]; nop word ptr [rax + rax]"
+ },
+ {
+  "name": "GO_GetActiveHier",
+  "rva": "0x203f5630",
+  "kind": "OK-code",
+  "sig": "jmp qword ptr [rip - 0x1aeb0bbf]; nop word ptr [rax + rax]"
+ },
+ {
+  "name": "GO_GetLayer",
+  "rva": "0x203f55d0",
+  "kind": "OK-code",
+  "sig": "jmp qword ptr [rip - 0x1aeb0b8f]; nop word ptr [rax + rax]"
+ },
+ {
+  "name": "GO_SetLayer",
+  "rva": "0x203f55e0",
+  "kind": "OK-code",
+  "sig": "mov rax, qword ptr [rip - 0x1aeb0b97]; jmp rax; nop word ptr [rax + rax]"
+ },
+ {
+  "name": "GO_GetTag",
+  "rva": "0x203f5680",
+  "kind": "OK-code",
+  "sig": "jmp qword ptr [rip - 0x1aeb0be7]; nop word ptr [rax + rax]"
+ },
+ {
+  "name": "GO_SetTag",
+  "rva": "0x203f5690",
+  "kind": "OK-code",
+  "sig": "mov rax, qword ptr [rip - 0x1aeb0bef]; jmp rax; nop word ptr [rax + rax]"
+ },
+ {
+  "name": "GO_GetComponents",
+  "rva": "0x203f50f0",
+  "kind": "OK-prologue",
+  "sig": "push rsi; push rdi; push rbx; sub rsp, 0x40"
+ },
+ {
+  "name": "Transform_GetLocalPos",
+  "rva": "0x202e4af0",
+  "kind": "OK-prologue",
+  "sig": "push rsi; sub rsp, 0x30; mov rax, rdx; mov rsi, rcx"
+ },
+ {
+  "name": "Transform_SetLocalPos",
+  "rva": "0x202e4bb0",
+  "kind": "OK-code",
+  "sig": "mov rax, qword ptr [rip - 0x1ad9e79f]; jmp rax; nop word ptr [rax + rax]"
+ },
+ {
+  "name": "Transform_GetEuler",
+  "rva": "0x202e7b70",
+  "kind": "OK-prologue",
+  "sig": "push rsi; sub rsp, 0x40; mov rax, rdx; mov rsi, rcx"
+ },
+ {
+  "name": "Transform_SetEuler",
+  "rva": "0x202e7cb0",
+  "kind": "OK-prologue",
+  "sig": "push rsi; sub rsp, 0x50; movss xmm0, dword ptr [rdx + 8]"
+ },
+ {
+  "name": "Transform_GetLocalScale",
+  "rva": "0x202e84b0",
+  "kind": "OK-prologue",
+  "sig": "push rsi; sub rsp, 0x30; mov rax, rdx; mov rsi, rcx"
+ },
+ {
+  "name": "Transform_SetLocalScale",
+  "rva": "0x202e8510",
+  "kind": "OK-code",
+  "sig": "mov rax, qword ptr [rip - 0x1ada20b7]; jmp rax; nop word ptr [rax + rax]"
+ },
+ {
+  "name": "Transform_GetParent",
+  "rva": "0x202e6450",
+  "kind": "OK-code",
+  "sig": "jmp qword ptr [rip - 0x1ada0107]; nop word ptr [rax + rax]"
+ },
+ {
+  "name": "Transform_GetChildCount",
+  "rva": "0x202ea010",
+  "kind": "OK-code",
+  "sig": "jmp qword ptr [rip - 0x1ada3caf]; nop word ptr [rax + rax]"
+ },
+ {
+  "name": "Transform_GetChild",
+  "rva": "0x202ea2b0",
+  "kind": "OK-code",
+  "sig": "mov rax, qword ptr [rip - 0x1ada3ef7]; jmp rax; nop word ptr [rax + rax]"
+ },
+ {
+  "name": "Camera_WorldToScreen",
+  "rva": "0x203e8bc0",
+  "kind": "OK-prologue",
+  "sig": "push rsi; sub rsp, 0x40; mov rax, rdx; mov rsi, rcx"
+ },
+ {
+  "name": "Behaviour_GetEnabled",
+  "rva": "0x1fd52290",
+  "kind": "OK-code",
+  "sig": "jmp qword ptr [rip - 0x1a80f787]; nop word ptr [rax + rax]"
+ },
+ {
+  "name": "Behaviour_SetEnabled",
+  "rva": "0x1fd522a0",
+  "kind": "OK-code",
+  "sig": "mov rax, qword ptr [rip - 0x1a80f78f]; jmp rax; nop word ptr [rax + rax]"
+ },
+ {
+  "name": "SceneMgr_GetCount",
+  "rva": "0x1ff6b740",
+  "kind": "OK-code",
+  "sig": "jmp qword ptr [rip - 0x1aa2a2cf]; nop word ptr [rax + rax]"
+ },
+ {
+  "name": "UID_Getter",
+  "rva": "0x213c6ac0",
+  "kind": "OK-prologue",
+  "sig": "push rsi; push rdi; sub rsp, 0x28; mov rdi, rdx"
+ },
+ {
+  "name": "String_FastAlloc",
+  "rva": "0x1de84000",
+  "kind": "OK-prologue",
+  "sig": "push rsi; push rdi; sub rsp, 0x28; test ecx, ecx"
+ },
+ {
+  "name": "AvatarSwitch",
+  "rva": "0x1c9c0150",
+  "kind": "OK-prologue",
+  "sig": "push r14; push rsi; push rdi; push rbx"
+ },
+ {
+  "name": "QuestMgr_GetActivePos",
+  "rva": "0x1a49e960",
+  "kind": "OK-prologue",
+  "sig": "push r15; push r14; push rsi; push rdi"
+ }
+]

@@ -1,0 +1,1076 @@
+[
+ {
+  "name": "App_GetTargetFrameRate",
+  "rva": "0x2086A7A0",
+  "verdict": "PASS-code",
+  "evidence": "jmp qword ptr [rip - 0x1b324217]; nop word ptr [rax + rax]"
+ },
+ {
+  "name": "App_SetTargetFrameRate",
+  "rva": "0x2086A7B0",
+  "verdict": "PASS-code",
+  "evidence": "jmp qword ptr [rip - 0x1b32421f]; nop word ptr [rax + rax]"
+ },
+ {
+  "name": "Quality_SetVSyncCount",
+  "rva": "0x204C66A0",
+  "verdict": "PASS-code",
+  "evidence": "jmp qword ptr [rip - 0x1af813c7]; nop word ptr [rax + rax]"
+ },
+ {
+  "name": "Camera_GetFOV",
+  "rva": "0x203E7D20",
+  "verdict": "PASS-code",
+  "evidence": "jmp qword ptr [rip - 0x1aea67cf]; nop word ptr [rax + rax]"
+ },
+ {
+  "name": "Camera_SetFOV",
+  "rva": "0x203E7D30",
+  "verdict": "PASS-code",
+  "evidence": "mov rax, qword ptr [rip - 0x1aea67d7]; jmp rax; nop word ptr [rax + rax]"
+ },
+ {
+  "name": "Cinemachine_PushState",
+  "rva": "0x20EAF070",
+  "verdict": "PASS-prologue",
+  "evidence": "push r14; push rsi; push rdi"
+ },
+ {
+  "name": "Camera_GetMain",
+  "rva": "0x203E92B0",
+  "verdict": "PASS-code",
+  "evidence": "jmp qword ptr [rip - 0x1aea7adf]; nop word ptr [rax + rax]"
+ },
+ {
+  "name": "Component_GetTransform",
+  "rva": "0x1FF5E100",
+  "verdict": "PASS-code",
+  "evidence": "jmp qword ptr [rip - 0x1aa1d137]; nop word ptr [rax + rax]"
+ },
+ {
+  "name": "Transform_GetPosition",
+  "rva": "0x202E7A30",
+  "verdict": "PASS-prologue",
+  "evidence": "push rsi; sub rsp, 0x30; mov rax, rdx"
+ },
+ {
+  "name": "Transform_SetPosition",
+  "rva": "0x202E7A90",
+  "verdict": "PASS-code",
+  "evidence": "mov rax, qword ptr [rip - 0x1ada168f]; jmp rax; nop word ptr [rax + rax]"
+ },
+ {
+  "name": "Transform_GetForward",
+  "rva": "0x202E8270",
+  "verdict": "PASS-prologue",
+  "evidence": "push rsi; sub rsp, 0x70; movaps xmmword ptr [rsp + 0x60], xmm9"
+ },
+ {
+  "name": "Transform_GetRight",
+  "rva": "0x202E7EF0",
+  "verdict": "PASS-prologue",
+  "evidence": "push rsi; sub rsp, 0x70; movaps xmmword ptr [rsp + 0x60], xmm9"
+ },
+ {
+  "name": "Chat_SkipStoryPlay",
+  "rva": "0x1B121540",
+  "verdict": "PASS-prologue",
+  "evidence": "push rsi; push rdi; sub rsp, 0x28"
+ },
+ {
+  "name": "ChatPlus_SkipStoryPlay",
+  "rva": "0x193DB420",
+  "verdict": "PASS-prologue",
+  "evidence": "push rsi; push rdi; sub rsp, 0x28"
+ },
+ {
+  "name": "ChatPlus_Update",
+  "rva": "0x193DA020",
+  "verdict": "PASS-prologue",
+  "evidence": "push rsi; push rdi; sub rsp, 0x38"
+ },
+ {
+  "name": "MainCity_SkipStoryPlay",
+  "rva": "0x18643AA0",
+  "verdict": "PASS-prologue",
+  "evidence": "push rsi; push rdi; sub rsp, 0x28"
+ },
+ {
+  "name": "MainCity_Update",
+  "rva": "0x186459F0",
+  "verdict": "PASS-prologue",
+  "evidence": "push rsi; push rdi; sub rsp, 0x38"
+ },
+ {
+  "name": "Buddy_GetSkillLevelByType",
+  "rva": "0x13196C60",
+  "verdict": "PASS-prologue",
+  "evidence": "push rsi; push rdi; sub rsp, 0x28"
+ },
+ {
+  "name": "Avatar_SkinUnlock",
+  "rva": "0x13195420",
+  "verdict": "PASS-prologue",
+  "evidence": "push rsi; push rdi; push rbx"
+ },
+ {
+  "name": "Avatar_InitDataItem",
+  "rva": "0x131953D0",
+  "verdict": "PASS-prologue",
+  "evidence": "push rsi; push rdi; sub rsp, 0x28"
+ },
+ {
+  "name": "OnBeingHit",
+  "rva": "0x1572E8D0",
+  "verdict": "PASS-prologue",
+  "evidence": "push rbp; push r15; push r14"
+ },
+ {
+  "name": "TakeDamage",
+  "rva": "0x1572C580",
+  "verdict": "PASS-prologue",
+  "evidence": "push rsi; push rdi; sub rsp, 0x28"
+ },
+ {
+  "name": "MultiHit",
+  "rva": "0x1572C580",
+  "verdict": "PASS-prologue",
+  "evidence": "push rsi; push rdi; sub rsp, 0x28"
+ },
+ {
+  "name": "SprintCooldown",
+  "rva": "0x15732730",
+  "verdict": "PASS-prologue",
+  "evidence": "push r14; push rsi; push rdi"
+ },
+ {
+  "name": "DamageMultiplier",
+  "rva": "0x15732730",
+  "verdict": "PASS-prologue",
+  "evidence": "push r14; push rsi; push rdi"
+ },
+ {
+  "name": "PropMod_KBF",
+  "rva": "0x14AB8780",
+  "verdict": "PASS-prologue",
+  "evidence": "push r15; push r14; push r13"
+ },
+ {
+  "name": "SpecialEnergy",
+  "rva": "0x15732730",
+  "verdict": "PASS-prologue",
+  "evidence": "push r14; push rsi; push rdi"
+ },
+ {
+  "name": "UltimateDecibel",
+  "rva": "0x15732730",
+  "verdict": "PASS-prologue",
+  "evidence": "push r14; push rsi; push rdi"
+ },
+ {
+  "name": "AlwaysStun",
+  "rva": "0x15732730",
+  "verdict": "PASS-prologue",
+  "evidence": "push r14; push rsi; push rdi"
+ },
+ {
+  "name": "InfiniteAssist",
+  "rva": "0x15732730",
+  "verdict": "PASS-prologue",
+  "evidence": "push r14; push rsi; push rdi"
+ },
+ {
+  "name": "AirCombat_ParryHit",
+  "rva": "0x15EDF950",
+  "verdict": "PASS-prologue",
+  "evidence": "push rsi; push rdi; sub rsp, 0x48"
+ },
+ {
+  "name": "AirCombat_ParryBtn",
+  "rva": "0x15EDECE0",
+  "verdict": "PASS-prologue",
+  "evidence": "push r14; push rsi; push rdi"
+ },
+ {
+  "name": "ElementChanger",
+  "rva": "0x1A77A120",
+  "verdict": "PASS-prologue",
+  "evidence": "push r15; push r14; push r13"
+ },
+ {
+  "name": "AJHN_ApplyHit",
+  "rva": "0x151861F0",
+  "verdict": "PASS-prologue",
+  "evidence": "push r15; push r14; push r12"
+ },
+ {
+  "name": "AJHN_ApplyHitAdv",
+  "rva": "0x15189A60",
+  "verdict": "PASS-prologue",
+  "evidence": "push rbp; push r15; push r14"
+ },
+ {
+  "name": "LD_DecreaseHp",
+  "rva": "0x16E51F00",
+  "verdict": "PASS-prologue",
+  "evidence": "push r14; push rsi; push rdi"
+ },
+ {
+  "name": "LD_DecreaseSp",
+  "rva": "0x16E521E0",
+  "verdict": "PASS-prologue",
+  "evidence": "push rsi; push rdi; push rbp"
+ },
+ {
+  "name": "KBF_ModifyProp4",
+  "rva": "0x14AB4830",
+  "verdict": "PASS-prologue",
+  "evidence": "push r14; push rsi; push rdi"
+ },
+ {
+  "name": "KBF_GetProp",
+  "rva": "0x14ABC7A0",
+  "verdict": "PASS-prologue",
+  "evidence": "push rsi; push rdi; push rbx"
+ },
+ {
+  "name": "Entity_GetCamp",
+  "rva": "0x12C5F380",
+  "verdict": "PASS-prologue",
+  "evidence": "push rsi; push rdi; push rbx"
+ },
+ {
+  "name": "Entity_GetProps",
+  "rva": "0x1DCACBB0",
+  "verdict": "PASS-prologue",
+  "evidence": "push rsi; push rdi; push rbx"
+ },
+ {
+  "name": "Element_VariantMap",
+  "rva": "0x1921ABF0",
+  "verdict": "PASS-prologue",
+  "evidence": "push r14; push rsi; push rdi"
+ },
+ {
+  "name": "GetLocalAvatar",
+  "rva": "0x11845010",
+  "verdict": "PASS-prologue",
+  "evidence": "push rsi; push rdi; sub rsp, 0x28"
+ },
+ {
+  "name": "Fly_TeleportToPos",
+  "rva": "0x11829DB0",
+  "verdict": "PASS-prologue",
+  "evidence": "push r14; push rsi; push rdi"
+ },
+ {
+  "name": "Fly_SetCollision",
+  "rva": "0x205AEBE0",
+  "verdict": "PASS-prologue",
+  "evidence": "push rbp; push rsi; push rdi"
+ },
+ {
+  "name": "Avatar_Level",
+  "rva": "0x13194F40",
+  "verdict": "PASS-prologue",
+  "evidence": "push r15; push r14; push rsi"
+ },
+ {
+  "name": "Avatar_Talent",
+  "rva": "0x13194F40",
+  "verdict": "PASS-prologue",
+  "evidence": "push r15; push r14; push rsi"
+ },
+ {
+  "name": "Avatar_SkillLevel",
+  "rva": "0x13196C60",
+  "verdict": "PASS-prologue",
+  "evidence": "push rsi; push rdi; sub rsp, 0x28"
+ },
+ {
+  "name": "DumbEnemies",
+  "rva": "0x1FDF4470",
+  "verdict": "PASS-prologue",
+  "evidence": "push rsi; sub rsp, 0x20; mov rsi, rcx"
+ },
+ {
+  "name": "DumbEnemies_Fixed",
+  "rva": "0x1FDF47E0",
+  "verdict": "PASS-prologue",
+  "evidence": "push rsi; push rdi; sub rsp, 0x28"
+ },
+ {
+  "name": "AI_SetActive",
+  "rva": "0x1182A300",
+  "verdict": "PASS-prologue",
+  "evidence": "push rbp; push r14; push rsi"
+ },
+ {
+  "name": "BattleRegion_Update",
+  "rva": "0x159FC1F0",
+  "verdict": "PASS-prologue",
+  "evidence": "push rbp; push rsi; sub rsp, 0x48"
+ },
+ {
+  "name": "FreezeEnemies",
+  "rva": "0x157366D0",
+  "verdict": "PASS-code",
+  "evidence": "mov rax, qword ptr [rdx]; mov edx, dword ptr [rdx + 8]; mov dword ptr [rcx + 0xe4], edx"
+ },
+ {
+  "name": "AutoDialogue",
+  "rva": "0x193DA020",
+  "verdict": "PASS-prologue",
+  "evidence": "push rsi; push rdi; sub rsp, 0x38"
+ },
+ {
+  "name": "Chat_GetCanAutoNext",
+  "rva": "0x1B1216B0",
+  "verdict": "PASS-prologue",
+  "evidence": "push rsi; push rdi; sub rsp, 0x28"
+ },
+ {
+  "name": "Chat_UpdateSkip",
+  "rva": "0x1B121660",
+  "verdict": "PASS-prologue",
+  "evidence": "push rsi; push rdi; sub rsp, 0x28"
+ },
+ {
+  "name": "Chat_StartSkip",
+  "rva": "0x1B1213F0",
+  "verdict": "PASS-prologue",
+  "evidence": "push rsi; sub rsp, 0x20; mov rsi, rcx"
+ },
+ {
+  "name": "Chat_OnNodeRun",
+  "rva": "0x1B1213A0",
+  "verdict": "PASS-prologue",
+  "evidence": "push rsi; push rdi; sub rsp, 0x28"
+ },
+ {
+  "name": "TypeText_Skip",
+  "rva": "0x1B145C30",
+  "verdict": "PASS-prologue",
+  "evidence": "push rsi; push rdi; sub rsp, 0x28"
+ },
+ {
+  "name": "Galgame_SkipUI",
+  "rva": "0x1D39A420",
+  "verdict": "PASS-prologue",
+  "evidence": "push rsi; sub rsp, 0x20; mov rsi, rcx"
+ },
+ {
+  "name": "MainCity_StartSkip",
+  "rva": "0x18643470",
+  "verdict": "PASS-prologue",
+  "evidence": "push rsi; push rdi; push rbx"
+ },
+ {
+  "name": "MainCity_ShowTrans",
+  "rva": "0x18647540",
+  "verdict": "PASS-prologue",
+  "evidence": "push r15; push r14; push r13"
+ },
+ {
+  "name": "MainCity_GetOptBtn",
+  "rva": "0x186473C0",
+  "verdict": "PASS-prologue",
+  "evidence": "push rsi; push rdi; push rbp"
+ },
+ {
+  "name": "UIBtn_GetBase",
+  "rva": "0x12EFF520",
+  "verdict": "PASS-prologue",
+  "evidence": "push rsi; sub rsp, 0x30; mov rsi, rcx"
+ },
+ {
+  "name": "UIBtn_Click",
+  "rva": "0x1C7E11C0",
+  "verdict": "PASS-prologue",
+  "evidence": "push rsi; push rdi; push rbx"
+ },
+ {
+  "name": "ChatPlus_StartSkip",
+  "rva": "0x193DB620",
+  "verdict": "PASS-prologue",
+  "evidence": "push rsi; push rdi; push rbx"
+ },
+ {
+  "name": "CriVideo_Play",
+  "rva": "0x1950FA00",
+  "verdict": "PASS-prologue",
+  "evidence": "push rsi; sub rsp, 0x20; mov rsi, rcx"
+ },
+ {
+  "name": "CriVideo_Stop",
+  "rva": "0x19510B00",
+  "verdict": "PASS-prologue",
+  "evidence": "push rsi; push rdi; sub rsp, 0x28"
+ },
+ {
+  "name": "CriVideo_Finish",
+  "rva": "0x1950F860",
+  "verdict": "PASS-prologue",
+  "evidence": "push rsi; sub rsp, 0x20; mov rsi, rcx"
+ },
+ {
+  "name": "MobVacuum",
+  "rva": "0x157366D0",
+  "verdict": "PASS-code",
+  "evidence": "mov rax, qword ptr [rdx]; mov edx, dword ptr [rdx + 8]; mov dword ptr [rcx + 0xe4], edx"
+ },
+ {
+  "name": "KillAura",
+  "rva": "0x159FC1F0",
+  "verdict": "PASS-prologue",
+  "evidence": "push rbp; push rsi; sub rsp, 0x48"
+ },
+ {
+  "name": "InstantWin",
+  "rva": "0x151C7D40",
+  "verdict": "PASS-prologue",
+  "evidence": "push rbp; push r15; push r14"
+ },
+ {
+  "name": "Win_BossBeginEnd",
+  "rva": "0x13316990",
+  "verdict": "PASS-prologue",
+  "evidence": "push r15; push r14; push r12"
+ },
+ {
+  "name": "Win_BossPrep",
+  "rva": "0x133172F0",
+  "verdict": "PASS-prologue",
+  "evidence": "push r15; push r14; push r12"
+ },
+ {
+  "name": "Win_HadalPrep",
+  "rva": "0x15118A70",
+  "verdict": "PASS-prologue",
+  "evidence": "push r15; push r14; push r13"
+ },
+ {
+  "name": "Win_HadalBeginEnd",
+  "rva": "0x15118EB0",
+  "verdict": "PASS-prologue",
+  "evidence": "push rsi; push rdi; push rbx"
+ },
+ {
+  "name": "Win_LDLevelEnd",
+  "rva": "0x1C2D5850",
+  "verdict": "PASS-prologue",
+  "evidence": "push r15; push r14; push rsi"
+ },
+ {
+  "name": "RoleSelect_CollectUnowned",
+  "rva": "0x1A1AE6C0",
+  "verdict": "PASS-prologue",
+  "evidence": "push rsi; sub rsp, 0x20; mov rsi, rcx"
+ },
+ {
+  "name": "RoleSelect_CanClick",
+  "rva": "0x1A2A4620",
+  "verdict": "PASS-prologue",
+  "evidence": "push rsi; sub rsp, 0x20; mov rsi, rcx"
+ },
+ {
+  "name": "Combat_ResolveHit",
+  "rva": "0x0C98F990",
+  "verdict": "PASS-prologue",
+  "evidence": "push rbp; push r15; push r14"
+ },
+ {
+  "name": "Combat_HitDirect",
+  "rva": "0x0C972CB0",
+  "verdict": "PASS-prologue",
+  "evidence": "push rbp; push r15; push r14"
+ },
+ {
+  "name": "Combat_HitDirect2",
+  "rva": "0x11696CD0",
+  "verdict": "PASS-prologue",
+  "evidence": "push rbp; push r15; push r14"
+ },
+ {
+  "name": "Combat_TryHit",
+  "rva": "0x0C968750",
+  "verdict": "PASS-prologue",
+  "evidence": "push r15; push r14; push r13"
+ },
+ {
+  "name": "Combat_EntityTick",
+  "rva": "0x1413F3B0",
+  "verdict": "PASS-prologue",
+  "evidence": "push r15; push r14; push rsi"
+ },
+ {
+  "name": "Fighter_GetCamp",
+  "rva": "0x15732450",
+  "verdict": "PASS-code",
+  "evidence": "mov eax, dword ptr [rcx + 0xb0]; ret; nop word ptr [rax + rax]"
+ },
+ {
+  "name": "KBF_PropModMain",
+  "rva": "0x14ABBD30",
+  "verdict": "PASS-prologue",
+  "evidence": "push r15; push r14; push r13"
+ },
+ {
+  "name": "KBF_PropModInner",
+  "rva": "0x14AB4A80",
+  "verdict": "PASS-prologue",
+  "evidence": "push r15; push r14; push rsi"
+ },
+ {
+  "name": "HitInfo_GetElem",
+  "rva": "0x145CA4F0",
+  "verdict": "PASS-prologue",
+  "evidence": "push rsi; push rdi; push rbx"
+ },
+ {
+  "name": "HitInfo_GetSpecText",
+  "rva": "0x145F0130",
+  "verdict": "PASS-prologue",
+  "evidence": "push rsi; sub rsp, 0x20; mov rsi, rcx"
+ },
+ {
+  "name": "Physics_MoveInst",
+  "rva": "0x13AE7700",
+  "verdict": "PASS-prologue",
+  "evidence": "push r14; push rsi; push rdi"
+ },
+ {
+  "name": "Physics_MoveStat",
+  "rva": "0x15FF83E0",
+  "verdict": "PASS-prologue",
+  "evidence": "push rsi; push rdi; push rbx"
+ },
+ {
+  "name": "Entity_GetTimeScale",
+  "rva": "0x1E198510",
+  "verdict": "PASS-prologue",
+  "evidence": "push rsi; push rdi; sub rsp, 0x38"
+ },
+ {
+  "name": "Entity_GetID",
+  "rva": "0x1E41E370",
+  "verdict": "PASS-code",
+  "evidence": "mov eax, dword ptr [rcx + 0x30]; ret; nop word ptr cs:[rax + rax]"
+ },
+ {
+  "name": "Hack_SetInvincible",
+  "rva": "0x1510CE10",
+  "verdict": "PASS-prologue",
+  "evidence": "push rsi; push rdi; push rbx"
+ },
+ {
+  "name": "Hack_ClearAlert",
+  "rva": "0x1510EC10",
+  "verdict": "PASS-prologue",
+  "evidence": "push rbp; push rsi; push rdi"
+ },
+ {
+  "name": "Skin_AllowEquip",
+  "rva": "0x18D9AF90",
+  "verdict": "PASS-prologue",
+  "evidence": "push rsi; push rdi; sub rsp, 0x68"
+ },
+ {
+  "name": "MonsterDB_EntryGetId",
+  "rva": "0x1D812D30",
+  "verdict": "PASS-prologue",
+  "evidence": "push rsi; push rdi; sub rsp, 0x38"
+ },
+ {
+  "name": "MonsterDB_EntryGetName",
+  "rva": "0x1D8135D0",
+  "verdict": "PASS-prologue",
+  "evidence": "push rsi; push rdi; sub rsp, 0x38"
+ },
+ {
+  "name": "Win_RequestDungeonEnd",
+  "rva": "0x151C86A0",
+  "verdict": "PASS-prologue",
+  "evidence": "push r15; push r14; push rsi"
+ },
+ {
+  "name": "MainCity_FinishChat",
+  "rva": "0x1A30FB70",
+  "verdict": "PASS-prologue",
+  "evidence": "push rsi; sub rsp, 0x20; mov rsi, rcx"
+ },
+ {
+  "name": "InLevel_FinishChat",
+  "rva": "0x1B2DDDE0",
+  "verdict": "PASS-prologue",
+  "evidence": "push rsi; push rdi; push rbx"
+ },
+ {
+  "name": "Animator_SetSpeed",
+  "rva": "0x212EE240",
+  "verdict": "PASS-code",
+  "evidence": "mov rax, qword ptr [rip - 0x1bda70ef]; jmp rax; nop word ptr [rax + rax]"
+ },
+ {
+  "name": "Agent_IsUnlocked",
+  "rva": "0x149FE530",
+  "verdict": "PASS-prologue",
+  "evidence": "push rsi; push rdi; push rbp"
+ },
+ {
+  "name": "Agent_IsTrial",
+  "rva": "0x149FC8B0",
+  "verdict": "PASS-prologue",
+  "evidence": "push r14; push rsi; push rdi"
+ },
+ {
+  "name": "Agent_CanUse",
+  "rva": "0x149FCD40",
+  "verdict": "PASS-prologue",
+  "evidence": "push rsi; push rdi; push rbx"
+ },
+ {
+  "name": "Agent_Check1",
+  "rva": "0x149FC0E0",
+  "verdict": "PASS-prologue",
+  "evidence": "push rsi; push rdi; push rbx"
+ },
+ {
+  "name": "Agent_Check2",
+  "rva": "0x149FC810",
+  "verdict": "PASS-prologue",
+  "evidence": "push rsi; push rdi; sub rsp, 0x28"
+ },
+ {
+  "name": "Agent_Check3",
+  "rva": "0x149FDA40",
+  "verdict": "PASS-prologue",
+  "evidence": "push rsi; push rdi; push rbx"
+ },
+ {
+  "name": "Agent_GetLevel",
+  "rva": "0x17A252D0",
+  "verdict": "PASS-prologue",
+  "evidence": "sub rsp, 0x28; mov rax, qword ptr [rcx + 0x70]; test rax, rax"
+ },
+ {
+  "name": "Agent_GetStar",
+  "rva": "0x17A25310",
+  "verdict": "PASS-code",
+  "evidence": "mov eax, 1; ret; nop word ptr cs:[rax + rax]"
+ },
+ {
+  "name": "Agent_GetSkillLv",
+  "rva": "0x17A27FB0",
+  "verdict": "PASS-prologue",
+  "evidence": "push rsi; push rdi; push rbx"
+ },
+ {
+  "name": "Skin_IsSingle",
+  "rva": "0x114E8690",
+  "verdict": "PASS-code",
+  "evidence": "cmp dword ptr [rcx + 0x28], 1; sete al; ret"
+ },
+ {
+  "name": "Skin_IsMulti",
+  "rva": "0x114E8530",
+  "verdict": "PASS-code",
+  "evidence": "cmp dword ptr [rcx + 0x28], 2; sete al; ret"
+ },
+ {
+  "name": "Skin_IsSkinGet",
+  "rva": "0x1BE11750",
+  "verdict": "PASS-prologue",
+  "evidence": "push rsi; push rdi; sub rsp, 0x28"
+ },
+ {
+  "name": "Skin_IsOwned",
+  "rva": "0x1DED5D60",
+  "verdict": "PASS-prologue",
+  "evidence": "push rsi; push rdi; push rbx"
+ },
+ {
+  "name": "Skin_IsOwnedObj",
+  "rva": "0x1DED5E80",
+  "verdict": "PASS-prologue",
+  "evidence": "push rsi; push rdi; sub rsp, 0x28"
+ },
+ {
+  "name": "Skin_IsOwnedObj2",
+  "rva": "0x1DED3010",
+  "verdict": "PASS-prologue",
+  "evidence": "push rbp; push r15; push r14"
+ },
+ {
+  "name": "Skin_SwitchTo",
+  "rva": "0x1B798310",
+  "verdict": "PASS-prologue",
+  "evidence": "push r14; push rsi; push rdi"
+ },
+ {
+  "name": "Skin_OnClickSwitch",
+  "rva": "0x1B79B040",
+  "verdict": "PASS-prologue",
+  "evidence": "push r14; push rsi; push rdi"
+ },
+ {
+  "name": "Skin_MgrIsOwned",
+  "rva": "0x1B8BFA60",
+  "verdict": "PASS-prologue",
+  "evidence": "push r14; push rsi; push rdi"
+ },
+ {
+  "name": "Skin_MgrFilter",
+  "rva": "0x1B8BE150",
+  "verdict": "PASS-prologue",
+  "evidence": "push rbp; push r15; push r14"
+ },
+ {
+  "name": "Skin_DataGetState",
+  "rva": "0x157603D0",
+  "verdict": "PASS-prologue",
+  "evidence": "push r15; push r14; push rsi"
+ },
+ {
+  "name": "RoleSelect_InitList",
+  "rva": "0x149FBE40",
+  "verdict": "PASS-prologue",
+  "evidence": "push r15; push r14; push rsi"
+ },
+ {
+  "name": "RoleSelect_MissionLock",
+  "rva": "0x1631B0F0",
+  "verdict": "PASS-prologue",
+  "evidence": "push r14; push rsi; push rdi"
+ },
+ {
+  "name": "UID_TipsUpdate",
+  "rva": "0x1C028820",
+  "verdict": "PASS-prologue",
+  "evidence": "push rsi; sub rsp, 0x20; mov rsi, rcx"
+ },
+ {
+  "name": "UID_TipsRefresh",
+  "rva": "0x1C029120",
+  "verdict": "PASS-prologue",
+  "evidence": "push rsi; push rdi; push rbx"
+ },
+ {
+  "name": "Endurance_IsOut",
+  "rva": "0x19CFAC90",
+  "verdict": "PASS-prologue",
+  "evidence": "push rsi; sub rsp, 0x20; mov rsi, rcx"
+ },
+ {
+  "name": "Endurance_GetCur",
+  "rva": "0x19CFA690",
+  "verdict": "PASS-prologue",
+  "evidence": "push rsi; push rdi; sub rsp, 0x28"
+ },
+ {
+  "name": "Endurance_GetMax",
+  "rva": "0x19CFAAC0",
+  "verdict": "PASS-prologue",
+  "evidence": "push rsi; push rdi; sub rsp, 0x28"
+ },
+ {
+  "name": "Endurance_Sprint",
+  "rva": "0x19CF98A0",
+  "verdict": "PASS-prologue",
+  "evidence": "push r15; push r14; push r12"
+ },
+ {
+  "name": "Elem_FFP_Get",
+  "rva": "0x17EA3DD0",
+  "verdict": "PASS-prologue",
+  "evidence": "push rsi; push rdi; sub rsp, 0x38"
+ },
+ {
+  "name": "Elem_Var1_Get",
+  "rva": "0x135F71F0",
+  "verdict": "PASS-code",
+  "evidence": "mov eax, dword ptr [rcx + 0x2c]; ret; nop word ptr cs:[rax + rax]"
+ },
+ {
+  "name": "Elem_Var2_Get",
+  "rva": "0x12E688F0",
+  "verdict": "PASS-prologue",
+  "evidence": "push rsi; sub rsp, 0x20; mov rsi, rcx"
+ },
+ {
+  "name": "Elem_ApplyAttr",
+  "rva": "0x174135D0",
+  "verdict": "PASS-prologue",
+  "evidence": "push r15; push r14; push rsi"
+ },
+ {
+  "name": "Win_BattleEnd",
+  "rva": "0x13FF4CC0",
+  "verdict": "PASS-prologue",
+  "evidence": "push r15; push r14; push r13"
+ },
+ {
+  "name": "Win_BattleIsEnd",
+  "rva": "0x13FEE440",
+  "verdict": "PASS-code",
+  "evidence": "mov al, 1; ret; nop word ptr cs:[rax + rax]"
+ },
+ {
+  "name": "Win_LevelEndStatic",
+  "rva": "0x15F1A420",
+  "verdict": "PASS-prologue",
+  "evidence": "push r15; push r14; push r12"
+ },
+ {
+  "name": "UID_GetShown",
+  "rva": "0x1C029840",
+  "verdict": "PASS-prologue",
+  "evidence": "push rsi; sub rsp, 0x20; mov rsi, rcx"
+ },
+ {
+  "name": "UID_UpdateInfo",
+  "rva": "0x1C028270",
+  "verdict": "PASS-prologue",
+  "evidence": "push r14; push rsi; push rdi"
+ },
+ {
+  "name": "MonsterDB_GetAll",
+  "rva": "0x18F8C3E0",
+  "verdict": "PASS-prologue",
+  "evidence": "push rsi; push rdi; push rbx"
+ },
+ {
+  "name": "MonsterDB_GetById",
+  "rva": "0x18F8C180",
+  "verdict": "PASS-prologue",
+  "evidence": "push r15; push r14; push rsi"
+ },
+ {
+  "name": "Monster_Create",
+  "rva": "0x1B920670",
+  "verdict": "PASS-prologue",
+  "evidence": "push r15; push r14; push r13"
+ },
+ {
+  "name": "Monster_CreateSync",
+  "rva": "0x13161AA0",
+  "verdict": "PASS-prologue",
+  "evidence": "push r15; push r14; push r13"
+ },
+ {
+  "name": "Monster_WaveCreate",
+  "rva": "0x13D09190",
+  "verdict": "PASS-prologue",
+  "evidence": "push r15; push r14; push r13"
+ },
+ {
+  "name": "Ability_Trigger",
+  "rva": "0x1C2DFF70",
+  "verdict": "PASS-prologue",
+  "evidence": "push rbp; push r15; push r14"
+ },
+ {
+  "name": "Hack_SwitchTo",
+  "rva": "0x15109C40",
+  "verdict": "PASS-prologue",
+  "evidence": "push r15; push r14; push r12"
+ },
+ {
+  "name": "Hack_OnUpdate",
+  "rva": "0x15108E00",
+  "verdict": "PASS-prologue",
+  "evidence": "push rbp; push rsi; push rdi"
+ },
+ {
+  "name": "Object_FindAll",
+  "rva": "0x202E3E30",
+  "verdict": "PASS-code",
+  "evidence": "jmp qword ptr [rip - 0x1ada016f]; nop word ptr [rax + rax]"
+ },
+ {
+  "name": "Object_FindObjects",
+  "rva": "0x202E3D10",
+  "verdict": "PASS-code",
+  "evidence": "jmp qword ptr [rip - 0x1ad9dbff]; nop word ptr [rax + rax]"
+ },
+ {
+  "name": "Object_GetName",
+  "rva": "0x202E2480",
+  "verdict": "PASS-prologue",
+  "evidence": "push rsi; sub rsp, 0x20; mov rsi, rcx"
+ },
+ {
+  "name": "Object_SetName",
+  "rva": "0x202DCD40",
+  "verdict": "PASS-prologue",
+  "evidence": "push rsi; push rdi; sub rsp, 0x28"
+ },
+ {
+  "name": "Object_Instantiate",
+  "rva": "0x202E2CE0",
+  "verdict": "PASS-prologue",
+  "evidence": "push rsi; push rdi; sub rsp, 0x28"
+ },
+ {
+  "name": "Object_Destroy",
+  "rva": "0x202E3C40",
+  "verdict": "PASS-prologue",
+  "evidence": "push rsi; sub rsp, 0x20; mov rsi, rcx"
+ },
+ {
+  "name": "GO_GetTransform",
+  "rva": "0x203F55C0",
+  "verdict": "PASS-code",
+  "evidence": "jmp qword ptr [rip - 0x1aeb0b87]; nop word ptr [rax + rax]"
+ },
+ {
+  "name": "GO_SetActive",
+  "rva": "0x203F5610",
+  "verdict": "PASS-code",
+  "evidence": "mov rax, qword ptr [rip - 0x1aeb0baf]; jmp rax; nop word ptr [rax + rax]"
+ },
+ {
+  "name": "GO_GetActiveSelf",
+  "rva": "0x203F5620",
+  "verdict": "PASS-code",
+  "evidence": "jmp qword ptr [rip - 0x1aeb0bb7]; nop word ptr [rax + rax]"
+ },
+ {
+  "name": "GO_GetActiveHier",
+  "rva": "0x203F5630",
+  "verdict": "PASS-code",
+  "evidence": "jmp qword ptr [rip - 0x1aeb0bbf]; nop word ptr [rax + rax]"
+ },
+ {
+  "name": "GO_GetLayer",
+  "rva": "0x203F55D0",
+  "verdict": "PASS-code",
+  "evidence": "jmp qword ptr [rip - 0x1aeb0b8f]; nop word ptr [rax + rax]"
+ },
+ {
+  "name": "GO_SetLayer",
+  "rva": "0x203F55E0",
+  "verdict": "PASS-code",
+  "evidence": "mov rax, qword ptr [rip - 0x1aeb0b97]; jmp rax; nop word ptr [rax + rax]"
+ },
+ {
+  "name": "GO_GetTag",
+  "rva": "0x203F5680",
+  "verdict": "PASS-code",
+  "evidence": "jmp qword ptr [rip - 0x1aeb0be7]; nop word ptr [rax + rax]"
+ },
+ {
+  "name": "GO_SetTag",
+  "rva": "0x203F5690",
+  "verdict": "PASS-code",
+  "evidence": "mov rax, qword ptr [rip - 0x1aeb0bef]; jmp rax; nop word ptr [rax + rax]"
+ },
+ {
+  "name": "GO_GetComponents",
+  "rva": "0x203F50F0",
+  "verdict": "PASS-prologue",
+  "evidence": "push rsi; push rdi; push rbx"
+ },
+ {
+  "name": "Transform_GetLocalPos",
+  "rva": "0x202E4AF0",
+  "verdict": "PASS-prologue",
+  "evidence": "push rsi; sub rsp, 0x30; mov rax, rdx"
+ },
+ {
+  "name": "Transform_SetLocalPos",
+  "rva": "0x202E4BB0",
+  "verdict": "PASS-code",
+  "evidence": "mov rax, qword ptr [rip - 0x1ad9e79f]; jmp rax; nop word ptr [rax + rax]"
+ },
+ {
+  "name": "Transform_GetEuler",
+  "rva": "0x202E7B70",
+  "verdict": "PASS-prologue",
+  "evidence": "push rsi; sub rsp, 0x40; mov rax, rdx"
+ },
+ {
+  "name": "Transform_SetEuler",
+  "rva": "0x202E7CB0",
+  "verdict": "PASS-prologue",
+  "evidence": "push rsi; sub rsp, 0x50; movss xmm0, dword ptr [rdx + 8]"
+ },
+ {
+  "name": "Transform_GetLocalScale",
+  "rva": "0x202E84B0",
+  "verdict": "PASS-prologue",
+  "evidence": "push rsi; sub rsp, 0x30; mov rax, rdx"
+ },
+ {
+  "name": "Transform_SetLocalScale",
+  "rva": "0x202E8510",
+  "verdict": "PASS-code",
+  "evidence": "mov rax, qword ptr [rip - 0x1ada20b7]; jmp rax; nop word ptr [rax + rax]"
+ },
+ {
+  "name": "Transform_GetParent",
+  "rva": "0x202E6450",
+  "verdict": "PASS-code",
+  "evidence": "jmp qword ptr [rip - 0x1ada0107]; nop word ptr [rax + rax]"
+ },
+ {
+  "name": "Transform_GetChildCount",
+  "rva": "0x202EA010",
+  "verdict": "PASS-code",
+  "evidence": "jmp qword ptr [rip - 0x1ada3caf]; nop word ptr [rax + rax]"
+ },
+ {
+  "name": "Transform_GetChild",
+  "rva": "0x202EA2B0",
+  "verdict": "PASS-code",
+  "evidence": "mov rax, qword ptr [rip - 0x1ada3ef7]; jmp rax; nop word ptr [rax + rax]"
+ },
+ {
+  "name": "Camera_WorldToScreen",
+  "rva": "0x203E8BC0",
+  "verdict": "PASS-prologue",
+  "evidence": "push rsi; sub rsp, 0x40; mov rax, rdx"
+ },
+ {
+  "name": "Behaviour_GetEnabled",
+  "rva": "0x1FD52290",
+  "verdict": "PASS-code",
+  "evidence": "jmp qword ptr [rip - 0x1a80f787]; nop word ptr [rax + rax]"
+ },
+ {
+  "name": "Behaviour_SetEnabled",
+  "rva": "0x1FD522A0",
+  "verdict": "PASS-code",
+  "evidence": "mov rax, qword ptr [rip - 0x1a80f78f]; jmp rax; nop word ptr [rax + rax]"
+ },
+ {
+  "name": "SceneMgr_GetCount",
+  "rva": "0x1FF6B740",
+  "verdict": "PASS-code",
+  "evidence": "jmp qword ptr [rip - 0x1aa2a2cf]; nop word ptr [rax + rax]"
+ },
+ {
+  "name": "UID_Getter",
+  "rva": "0x213C6AC0",
+  "verdict": "PASS-prologue",
+  "evidence": "push rsi; push rdi; sub rsp, 0x28"
+ },
+ {
+  "name": "String_FastAlloc",
+  "rva": "0x1DE84000",
+  "verdict": "PASS-prologue",
+  "evidence": "push rsi; push rdi; sub rsp, 0x28"
+ },
+ {
+  "name": "AvatarSwitch",
+  "rva": "0x1C9C0150",
+  "verdict": "PASS-prologue",
+  "evidence": "push r14; push rsi; push rdi"
+ },
+ {
+  "name": "QuestMgr_GetActivePos",
+  "rva": "0x1A49E960",
+  "verdict": "PASS-prologue",
+  "evidence": "push r15; push r14; push rsi"
+ }
+]
